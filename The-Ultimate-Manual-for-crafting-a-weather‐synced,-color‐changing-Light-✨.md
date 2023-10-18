@@ -7,7 +7,7 @@ Ever laid in bed wondering what kind of weather you'll face when you open the cu
 I'll be guiding you step by step through the process, Pictures, common mistakes and bad jokes included.😄 
 
 # The process
-In the following chapters you'll be able to follow along with my process. If you just want the finalized code and just want to copy and past it. skip to: "The results"
+In the following chapters you'll be able to follow along with my process. If you just want the finalized code and want to copy and past it. Skip to: "The results"
 
 ## Step 1, Collect the required components:
 In this case we'll require
