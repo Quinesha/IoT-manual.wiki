@@ -32,9 +32,9 @@ https://docs.arduino.cc/software/ide-v1/tutorials/macOS
 
 ## Step 2, connect the cables from the LEDstrip to the Arduino board
 
-- connect the wire from 5V to 3V3
-- connect the middle wire (Din) to D5
-- connect GND wire to GND
+- Connect the wire from 5V to 3V3
+- Connect the middle wire (Din) to D5
+- Connect GND wire to GND
 
 <img src="https://github.com/Quinesha/IoT/assets/113134070/76b4a0ad-7c68-4b38-b403-3249b2f02a93" width="50%">
 
