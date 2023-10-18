@@ -49,7 +49,7 @@ I use a usb c to usb b micro as my cable.
 
 <img src="https://github.com/Quinesha/IoT/assets/113134070/dfd570c8-4493-4ece-82de-db8bb9e4cd18" width="50%">
 
-Now make sure you've selected the right COM. You can check this in the settings of your device. On wondows it looks like this:
+Now make sure you've selected the right COM. You can check this in the settings of your device. On windows it looks like this:
 settings > bluetooth and devices > devices:
 
 <img width="721" alt="image" src="https://github.com/Quinesha/IoT/assets/113134070/c7ed5de2-cd05-4514-965a-891ec9ce1ea0">
