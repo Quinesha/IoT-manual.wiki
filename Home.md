@@ -1,1 +1,1 @@
-Welcome to the IoT-manual wiki!
+Welcome to the IoT-manual wiki! 🌈 
