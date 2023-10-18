@@ -578,6 +578,15 @@ void adjustLEDs(String condition) {
 #### Clear skies in Amsterdam 18-10-2023, 04:32
 ![Afbeelding van WhatsApp op 2023-10-18 om 04 37 00_892d86f3](https://github.com/Quinesha/IoT/assets/113134070/fb267fe8-6794-4084-a5db-54e550937662)
 
+## Final tip
+If you get this error
+```
+Successfully connected to the API server!
+deserializeJson() failed: InvalidInput
+```
+The issue is most likely that you exceeded the limit op the API in a short timeframe. 
+To counteract this, just unplug the board for about 5 minutes and then try again. this should fix the problem
+
 ## Sources
 - https://www.weatherapi.com/
 - https://www.weatherapi.com/api-explorer.aspx#forecast
