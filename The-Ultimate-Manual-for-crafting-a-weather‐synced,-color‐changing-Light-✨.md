@@ -459,10 +459,10 @@ It Finally works!
 #include <ArduinoJson.h>
 #include <Adafruit_NeoPixel.h>
 
-const char* ssid = "Quinesha's phone";
-const char* password = "phone123";
-const char* apiKey = "63968cfc80b34c599ee225943231710";
-const char* city = "Istanbul";
+const char* ssid = "YOUR_SSID";
+const char* password = "YOUR_PASSWORD";
+const char* apiKey = "YOUR_WEATHERAPI_API_KEY";
+const char* city = "YOUR_CITY";
 const char* serverName = "api.weatherapi.com";
 
 #define LED_PIN      D5
